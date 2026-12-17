@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local data and model artifacts
+*.npz
+*.pkl
+*.rar
+*.joblib
+*.parquet
+*.pt
+*.pth
+*.ckpt
+
+# Local environments and secrets
+.env
+.venv/
+venv/
+credentials.json
+token.json
+
+# OS
+.DS_Store
