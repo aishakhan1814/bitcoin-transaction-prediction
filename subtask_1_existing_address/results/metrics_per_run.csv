@@ -1,0 +1,2 @@
+protocol,category,model,run,accuracy,precision,recall,f1,tp,fp,tn,fn
+authors,Blackmail,GCN,1,0.6435185185185185,0.6324786324786325,0.6851851851851852,0.6577777777777778,74,43,65,34

@@ -1,0 +1,4 @@
+,,ours_final,ours_final,ours_final,ours_final,ours_best,ours_best,ours_best,ours_best,paper_table7,paper_table7,paper_table7,paper_table7,authors_logs_final,authors_logs_final,authors_logs_final,authors_logs_final,authors_logs_best,authors_logs_best,authors_logs_best,authors_logs_best
+,,accuracy,precision,recall,f1,accuracy,precision,recall,f1,accuracy,precision,recall,f1,accuracy,precision,recall,f1,accuracy,precision,recall,f1
+category,model,,,,,,,,,,,,,,,,,,,,
+Blackmail,GCN,64.35185185185185,63.24786324786324,68.51851851851852,65.77777777777779,65.27777777777779,59.01639344262295,100.0,74.22680412371135,77.3,70.1,95.4,80.8,63.88888888888889,62.93412523695958,49.25925925925926,53.47024897997413,77.31481481481481,70.06802721088435,95.37037037037037,80.7843137254902

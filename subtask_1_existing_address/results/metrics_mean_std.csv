@@ -1,0 +1,2 @@
+protocol,category,model,accuracy,precision,recall,f1
+authors,Blackmail,GCN,64.4 (n=1),63.2 (n=1),68.5 (n=1),65.8 (n=1)

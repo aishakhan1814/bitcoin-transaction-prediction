@@ -1,0 +1,15 @@
+{
+  "preset": "pilot",
+  "epochs": 2,
+  "batch_size": 32,
+  "lr": 0.001,
+  "base_seed": 42,
+  "fanouts": [
+    1000,
+    1000
+  ],
+  "hidden": 147,
+  "deduplicate": false,
+  "commit": "508606fa75e5663a2930a3ee557eac7b03b28532",
+  "implementation": "v1"
+}

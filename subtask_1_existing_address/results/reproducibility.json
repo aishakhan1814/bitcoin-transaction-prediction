@@ -1,0 +1,24 @@
+{
+  "config": {
+    "preset": "pilot",
+    "epochs": 2,
+    "batch_size": 32,
+    "lr": 0.001,
+    "base_seed": 42,
+    "fanouts": [
+      1000,
+      1000
+    ],
+    "hidden": 147,
+    "deduplicate": false,
+    "commit": "508606fa75e5663a2930a3ee557eac7b03b28532",
+    "implementation": "v1"
+  },
+  "python": "3.13.18",
+  "torch": "2.14.1+cu130",
+  "device": "Tesla T4",
+  "data_sha256": "5764c7367c2e6ad2c43ea83f4767d076dabe30d7f059a89f8d27cf902c4f528a",
+  "completed_runs": 1,
+  "planned_runs": 1,
+  "type": "implementation-based reproduction (not exact)"
+}
