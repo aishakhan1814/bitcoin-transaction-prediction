@@ -1,0 +1,38 @@
+{
+  "blackmail": {
+    "category": "blackmail",
+    "file": "subtask2_blackmail.npz",
+    "columns_in_file": 3,
+    "feature_resolution": "npz",
+    "shape_loaded": [
+      10000,
+      5,
+      84
+    ],
+    "dtype": "float32",
+    "n_rows_file": 58556,
+    "n_rows_loaded": 10000,
+    "file_positive": 28714,
+    "file_negative": 29842,
+    "file_total": 58556,
+    "paper_positive": 29842,
+    "paper_negative": 28714,
+    "paper_total": 58556,
+    "diff_positive": -1128,
+    "diff_negative": 1128,
+    "diff_total": 0,
+    "loaded_positive": 4904,
+    "loaded_negative": 5096,
+    "label_type_counts_file": null,
+    "label_type_available": false,
+    "matches_paper_counts": "False",
+    "problems": [],
+    "split": {
+      "split_mode": "group",
+      "n_train": 8675,
+      "n_test": 1325,
+      "train_pos": 4278,
+      "test_pos": 626
+    }
+  }
+}

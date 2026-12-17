@@ -1,0 +1,59 @@
+{
+  "mode": "PILOT",
+  "full_unlocked": false,
+  "seed": 42,
+  "experiment": {
+    "name": "PILOT",
+    "categories": [
+      "blackmail"
+    ],
+    "models": [
+      "RF"
+    ],
+    "n_runs": 1,
+    "max_samples": 10000
+  },
+  "device": "cuda",
+  "paths": {
+    "project": "/content/drive/MyDrive/bitcoin_next_one",
+    "data": "/content/drive/MyDrive/bitcoin_next_one/data",
+    "out": "/content/drive/MyDrive/bitcoin_next_one/outputs/pilot_group_seed42"
+  },
+  "paper_settings": {
+    "trace_depth": 5,
+    "max_tx_per_address": 10000,
+    "first_k_inputs": 3,
+    "split": "8:2",
+    "hidden_size": 252,
+    "num_layers": 3,
+    "mlp_hidden_layers": 2,
+    "mlp_hidden": 252,
+    "optimizer": "Adam",
+    "loss": "MSE",
+    "n_runs": 5
+  },
+  "implementation_choices": {
+    "batch_size": 32,
+    "lr": 0.001,
+    "epochs": 50,
+    "test_size": 0.2,
+    "stratified_split": true,
+    "split_mode": "group",
+    "drop_future_features": false,
+    "rf_params": {
+      "n_estimators": 100,
+      "n_jobs": -1
+    },
+    "ckpt_every": 5,
+    "max_paths_per_labeled_tx": 2,
+    "sequence_head": "Linear(252,1)+Sigmoid on last time step",
+    "nn_input_transform": "per-column z-score (train rows in group mode, all rows in paper_random)"
+  },
+  "versions": {
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "sklearn": "1.6.1",
+    "torch": "2.14.1+cu130"
+  }
+}

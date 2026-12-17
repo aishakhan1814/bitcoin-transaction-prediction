@@ -1,0 +1,3 @@
+category,source,positive,negative,total,paper_positive,paper_negative,paper_total,pos_diff,neg_diff
+blackmail,file,28714,29842,58556,29842.0,28714.0,58556.0,-1128.0,1128.0
+blackmail,subset_used_for_training,4904,5096,10000,,,,,

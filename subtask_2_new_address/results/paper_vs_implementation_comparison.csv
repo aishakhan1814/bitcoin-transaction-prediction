@@ -1,0 +1,5 @@
+category,model,metric,paper_value,implementation_value,difference_pp,mode,n_runs,comparable_to_paper
+blackmail,RF,ACC,66.9,67.4,0.5,PILOT,1,False
+blackmail,RF,F1,66.8,69.01,2.21,PILOT,1,False
+blackmail,RF,Precision,65.9,62.63,-3.27,PILOT,1,False
+blackmail,RF,Recall,67.6,76.84,9.24,PILOT,1,False

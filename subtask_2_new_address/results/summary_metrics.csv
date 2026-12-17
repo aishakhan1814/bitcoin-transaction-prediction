@@ -1,0 +1,2 @@
+category,model,n_runs_completed,selected_run,accuracy,precision,recall,f1,tn,fp,fn,tp,mean_accuracy,std_accuracy,mean_f1,final_epoch_accuracy_of_selected
+blackmail,RF,1,0,0.6739622641509434,0.6263020833333334,0.768370607028754,0.6901004304160688,412,287,145,481,0.6739622641509434,0.0,0.6901004304160688,0.6739622641509434
